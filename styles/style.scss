@@ -1,0 +1,135 @@
+@use 'base';
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: base.$cream;
+    padding: 5rem 0.75rem 10.75rem 0.75rem;
+
+    .card-wrapper {
+        background-color: base.$white;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        max-width: 21.875rem;
+
+        picture {
+            img {
+                width: 100%;
+                display: block;
+            }
+        }
+
+        .product-preview {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+
+            .product-details {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                .product-type {
+                    color: base.$grey;
+                    font-weight: base.$medium-font-weight;
+                    font-size: 0.75rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.3125rem;
+                    line-height: 120%;
+                }
+
+                .product-title {
+                    font-size: 2rem;
+                    font-weight: base.$bold-font-weight;
+                    font-family: 'Fraunces', sans-serif;
+                    line-height: 100%;
+                    color: base.$black;
+                }
+
+                .product-description {
+                    color: base.$grey;
+                    font-size: 0.875rem;
+                    font-weight: base.$medium-font-weight;
+                    line-height: 160%;
+                }
+            }
+
+            .price-tags {
+                display: flex;
+                gap: 1rem;
+                align-items: center;
+
+                .price {
+                    color: base.$green-500;
+                    font-family: 'Fraunces', sans-serif;
+                    font-size: 2rem;
+                    font-weight: base.$bold-font-weight;
+                }
+
+                .discount-price {
+                    color: base.$grey;
+                    font-weight: base.$medium-font-weight;
+                    font-size: 0.8125rem;
+                    line-height: 120%;
+                }
+            }
+
+            .add-to-cart-button {
+                background-color: base.$green-500;
+                border: none;
+                border-radius: 0.5rem;
+                color: base.$white;
+                display: flex;
+                gap: 0.5rem;
+                align-items: center;
+                padding: 1rem 0;
+                justify-content: center;
+                cursor: pointer;
+
+                .cart-icon {
+                    width: 1.125rem;
+                    height: 1.125rem;
+                }
+
+                .add-to-cart {
+                    font-size: 0.875rem;
+                    line-height: 110%;
+                    font-weight: base.$bold-font-weight;
+                }
+
+                &:hover {
+                    background-color: base.$green-700;
+                }
+
+                &:focus-visible {
+                    outline: 0.25rem solid black;
+                }
+            }
+        }  
+    }
+}
+
+@media (min-width: 48rem) {
+    body {
+        padding: 10rem 5.25rem;
+
+        .card-wrapper {
+            flex-direction: row;
+            max-width: 37.5rem;
+
+            picture {
+                flex: 1 1 50%;
+            }
+
+            .product-preview {
+                flex: 1 1 50%;
+            }
+        }
+    }
+}

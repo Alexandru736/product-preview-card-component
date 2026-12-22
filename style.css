@@ -1,0 +1,122 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(30, 38%, 92%);
+  padding: 5rem 0.75rem 10.75rem 0.75rem;
+}
+body .card-wrapper {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-width: 21.875rem;
+}
+body .card-wrapper picture img {
+  width: 100%;
+  display: block;
+}
+body .card-wrapper .product-preview {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+body .card-wrapper .product-preview .product-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+body .card-wrapper .product-preview .product-details .product-type {
+  color: hsl(228, 12%, 48%);
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3125rem;
+  line-height: 120%;
+}
+body .card-wrapper .product-preview .product-details .product-title {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Fraunces", sans-serif;
+  line-height: 100%;
+  color: hsl(212, 21%, 14%);
+}
+body .card-wrapper .product-preview .product-details .product-description {
+  color: hsl(228, 12%, 48%);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 160%;
+}
+body .card-wrapper .product-preview .price-tags {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+body .card-wrapper .product-preview .price-tags .price {
+  color: hsl(158, 36%, 37%);
+  font-family: "Fraunces", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+body .card-wrapper .product-preview .price-tags .discount-price {
+  color: hsl(228, 12%, 48%);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  line-height: 120%;
+}
+body .card-wrapper .product-preview .add-to-cart-button {
+  background-color: hsl(158, 36%, 37%);
+  border: none;
+  border-radius: 0.5rem;
+  color: hsl(0, 0%, 100%);
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 1rem 0;
+  justify-content: center;
+  cursor: pointer;
+}
+body .card-wrapper .product-preview .add-to-cart-button .cart-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+body .card-wrapper .product-preview .add-to-cart-button .add-to-cart {
+  font-size: 0.875rem;
+  line-height: 110%;
+  font-weight: 700;
+}
+body .card-wrapper .product-preview .add-to-cart-button:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+body .card-wrapper .product-preview .add-to-cart-button:focus-visible {
+  outline: 0.25rem solid black;
+}
+
+@media (min-width: 48rem) {
+  body {
+    padding: 10rem 5.25rem;
+  }
+  body .card-wrapper {
+    flex-direction: row;
+    max-width: 37.5rem;
+  }
+  body .card-wrapper picture {
+    flex: 1 1 50%;
+  }
+  body .card-wrapper .product-preview {
+    flex: 1 1 50%;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
